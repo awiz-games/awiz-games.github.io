@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://awiz-games.github.io/sitemap.xml
+Sitemap: https://awiz.co.kr/sitemap.xml
