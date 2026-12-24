@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#151b18">
-<title>오늘도 분식집 · 체험하기 | K-Snack Merge mini demo</title>
-<meta name="description" content="오늘도 분식집(K-Snack Merge)을 브라우저에서 1분 동안 맛보기. 재료를 합쳐 손님에게 대접해 보세요. Try a 1-minute demo of K-Snack Merge in your browser.">
-<meta property="og:title" content="오늘도 분식집 · 1분 체험하기 / K-Snack Merge mini demo"><meta property="og:image" content="https://awiz.co.kr/assets/hero.webp"><meta property="og:type" content="website">
+<title>오늘도 분식집 · 체험하기 | Everyday Bunsik mini demo</title>
+<meta name="description" content="오늘도 분식집을 브라우저에서 1분 동안 맛보기. 재료를 합쳐 손님에게 대접해 보세요. Try a 1-minute demo of Everyday Bunsik in your browser.">
+<meta property="og:title" content="오늘도 분식집 · 1분 체험하기 / Everyday Bunsik mini demo"><meta property="og:image" content="https://awiz.co.kr/assets/hero.webp"><meta property="og:type" content="website">
 <link rel="canonical" href="https://awiz.co.kr/play/"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <style>
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
@@ -68,7 +68,7 @@ const qs=new URLSearchParams(location.search);
 let L=(qs.get('lang')||(navigator.language||'ko')).slice(0,2);if(!['ko','en','ja'].includes(L))L='en';
 const I={ko:0,en:1,ja:2}[L];document.documentElement.lang=L;
 const TX={
- ttl:['오늘도 분식집 · 1분 체험','K-Snack Merge · 1-minute taste','韓国屋台マージ・1分体験'],
+ ttl:['오늘도 분식집 · 1분 체험','Everyday Bunsik · 1-minute taste','今日もブンシク店・1分体験'],
  h0:['재료 상자를 눌러 보세요!','Tap an ingredient box!','材料の箱をタップしてね！'],
  h1:['같은 음식끼리 끌어다 합쳐요','Drag matching food together to merge','同じ料理をドラッグして合わせよう'],
  h2:['주문한 음식을 손님에게 끌어다 주세요','Drag the order to the guest','注文の料理をお客さんへドラッグ'],
@@ -85,7 +85,7 @@ const TX={
  back:['← 홈','← Home','← ホーム'],
 };
 const t=k=>TX[k][I];
-const PLAY='https://play.google.com/store/apps/details?id=com.awiz.ksnack&referrer=utm_source%3Dwebsite_play_'+L;
+const PLAY='https://play.google.com/store/apps/details?id=com.awiz.ksnack&referrer=utm_source%3Dwebsite_play_'+L+'%26utm_medium%3Dweb%26utm_campaign%3Ddemo';
 const GUESTS=[['elder',['김할매','Granny Kim','キムばあちゃん']],['student',['김철수','Cheolsu','チョルス']],['office',['이대리','Mr. Lee','イ代理']],['schoolgirl',['한소윤','Soyun','ソユン']],['nurse',['양간호사','Nurse Yang','ヤン看護師']],['glutton',['왕대식','Daesik','デシク']],['tourist',['엠마','Emma','エマ']],['busan',['부산 이모','Busan Auntie','釜山のおばちゃん']],['maid',['유나','Yuna','ユナ']],['doctor',['정선생','Dr. Jeong','チョン先生']]];
 const THANKS=[['잘 먹을게요!','Thank you!','いただきます！'],['이 맛이야!','That\'s the taste!','この味！'],['또 올게요~','I\'ll be back~','また来ます〜'],['최고예요!','The best!','最高！']];
 const MAX=5,GOAL=6,COLS=5,ROWS=6;

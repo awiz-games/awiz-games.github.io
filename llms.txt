@@ -1,9 +1,9 @@
-# 오늘도 분식집 (K-Snack Merge: Korean Food)
+# 오늘도 분식집 (Everyday Bunsik: Merge & Story)
 
 > Cozy mobile merge game about Korean street food (bunsik) by AWIZ GAMES. Merge ingredients into tteokbokki, kimbap and fishcake, serve regulars who each have their own story, and grow a tiny street cart into the best snack shop in the neighborhood. Android, free to play with optional purchases. Out now on Google Play (Android).
 
 ## Key facts
-- Names: 오늘도 분식집 (Korean; formerly 최사장네 분식집) · K-Snack Merge: Korean Food (English) · 韓国屋台マージ：Kスナック (Japanese)
+- Names: 오늘도 분식집 (Korean; formerly 최사장네 분식집) · Everyday Bunsik: Merge & Story (English; formerly K-Snack Merge) · 今日もブンシク店：マージ ＆ ストーリー (Japanese; formerly 韓国屋台マージ)
 - Genre: merge puzzle + restaurant management + story
 - Platform: Android (Google Play)
 - Status: released on Google Play (2026-12-20)
